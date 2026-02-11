@@ -1,0 +1,89 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>love for kamuuuu</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom, #ffcccc, #ffe6e6);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #e91e63;
+            font-size: 2.5em;
+            animation: heartbeat 1.5s infinite;
+        }
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        p {
+            font-size: 1.2em;
+            margin: 20px 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            margin: 20px 0;
+        }
+        audio {
+            margin: 20px 0;
+        }
+        .hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .heart {
+            position: absolute;
+            color: #ff69b4;
+            font-size: 2em;
+            animation: fall 5s linear infinite;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    <h1>love u gantenggg</h1>
+    <p> haiiieee, jagaa kesehatan okieee???? kurang-kurangin ngerokok saam ngepeve nya, kalo kamu masiii sayang tubuh kamu samaa jangan lupaa sayang akuu jugaa, jihahaha</p>
+    <img src="<a href="https://ibb.co.com/KcFGjDph"><img src="https://i.ibb.co.com/KcFGjDph/Screenshot-2026-02-04-02-14-53-11-c28519d624689b8d548e2809af584b0c.jpg" alt="Screenshot-2026-02-04-02-14-53-11-c28519d624689b8d548e2809af584b0c" border="0"></a>"
+    <p>inget ini nggaa?? inii waktuuu pertama kalii nyaa kitaaa ketemuu</p>
+    <p>inget banget ihh, lagu pertama yang kamu nyanyiin buat aku tuu lagu mangu, masii apal ngga lagu nyaa?? kalo masii nyanyiin lagii gasii</p>
+    <button onclick="showMessage()">Klik untuk Pesan Rahasia</button>
+    <p id="secret" style="display:none; font-weight:bold; color:#e91e63;">sayanggg banyakkk banyakk buatt kamuuuuuuuu, goodnight akuuu tidurrr duluannn jangann lupaaa tidurrrr jugaaaa yaaaa, love uuuuuu</p>
+
+    <script>
+        // Efek hati jatuh
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDelay = Math.random() * 5 + 's';
+            document.getElementById('hearts').appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+        setInterval(createHeart, 500);
+
+        // Fungsi untuk pesan rahasia
+        function showMessage() {
+            document.getElementById('secret').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+/* Background dan font dasar */
+body {
+    background: linear-gradient(to bottom, #ffcccc, #ffe6e6);
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Styling judul dengan animasi */
+h1 {
+    color: #e91e63;
+    font-size: 2.5em;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* Styling paragraf */
+p {
+    font-size: 1.2em;
+    margin: 20px 0;
+}
+
+/* Styling gambar */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin: 20px 0;
+}
+
+/* Styling audio */
+audio {
+    margin: 20px 0;
+}
+
+/* Styling form */
+textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    border: 2px solid #e91e63;
+    border-radius: 5px;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #c2185b;
+}
+
+/* Styling tampilan pesan */
+.message-display {
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 2px solid #e91e63;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.message-display h3 {
+    color: #e91e63;
+}
+
+/* Efek hati jatuh */
+.hearts {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.heart {
+    position: absolute;
+    color: #ff69b4;
+    font-size: 2em;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-100vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
+
+/* Responsif untuk ponsel */
+@media (max-width: 600px) {
+    h1 { font-size: 2em; }
+    p { font-size: 1em; }
+    textarea { width: 90%; }
+}
